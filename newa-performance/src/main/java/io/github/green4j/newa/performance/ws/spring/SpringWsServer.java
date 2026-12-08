@@ -71,6 +71,13 @@ public final class SpringWsServer implements WsServer {
         return new SpringWsServer(context);
     }
 
+    /**
+     * @return the application context, for a test which has to reach into the framework's own beans
+     */
+    public ConfigurableApplicationContext context() {
+        return context;
+    }
+
     @Override
     public int port() {
         return port;
