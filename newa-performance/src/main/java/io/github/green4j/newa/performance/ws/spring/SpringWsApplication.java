@@ -388,7 +388,7 @@ public class SpringWsApplication {
          * <p>
          * Boot gives {@code clientOutboundChannel} {@code availableProcessors() * 2} threads, so two
          * publications to one destination are two tasks which may run in either order and reach a subscriber
-         * in the order they won - {@code StompDeliveryOrderTest} measures it. The other two servers deliver an
+         * in the order they won - {@code StompDeliveryOrderTest} shows it. The other two servers deliver an
          * ordered stream, so this one is configured to as well, and one thread is the only way: the executor
          * is handed a {@code Runnable} per handler and cannot pin a session's tasks to a thread the way
          * {@link FanoutHandler} does. The throughput it costs is reported rather than avoided.
